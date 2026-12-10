@@ -11,6 +11,9 @@ ro.aospa.version                       u:object_r:custom_version_prop:s0
 ro.aospa.version.major                 u:object_r:custom_version_prop:s0
 ro.aospa.version.minor                 u:object_r:custom_version_prop:s0
 
+# QTI hooks (TARGET_DISABLE_QTI_HOOKS)
+ro.aospa.disable_qti_hooks             u:object_r:build_prop:s0 exact bool
+
 # Pixel props
 persist.sys.spoof.                     u:object_r:custom_version_prop:s0
 persist.sys.pihooks.                   u:object_r:custom_version_prop:s0

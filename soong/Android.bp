@@ -72,6 +72,24 @@ legacy_vendor_graphicbuffer {
     },
 }
 
+// Skip QTI-only service lookups and vendor properties on non-Qualcomm SoCs
+soong_config_module_type {
+    name: "qti_hooks",
+    module_type: "cc_defaults",
+    config_namespace: "aospaQtiVars",
+    bool_variables: ["disable_qti_hooks"],
+    properties: ["cflags"],
+}
+
+qti_hooks {
+    name: "disable_qti_hooks_defaults",
+    soong_config_variables: {
+        disable_qti_hooks: {
+            cflags: ["-DDISABLE_QTI_HOOKS"],
+        },
+    },
+}
+
 soong_config_module_type {
     name: "powershare_node",
     module_type: "cc_defaults",
