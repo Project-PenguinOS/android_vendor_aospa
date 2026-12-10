@@ -181,6 +181,14 @@ PRODUCT_PACKAGES += \
     UdfpsIcons
 endif
 
+# Non-Qualcomm SoCs (e.g. Google Tensor): skip lookups of QTI-only services
+# (perf HAL, servicetracker) and QTI vendor properties that do not exist there
+ifeq ($(TARGET_DISABLE_QTI_HOOKS), true)
+$(call soong_config_set_bool,aospaQtiVars,disable_qti_hooks,true)
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
+    ro.aospa.disable_qti_hooks=true
+endif
+
 # Keyboard: the PenguinOS LatinIME instead of Gboard
 ifeq ($(TARGET_USES_PENGUIN_LATINIME), true)
 PRODUCT_PACKAGES += \
