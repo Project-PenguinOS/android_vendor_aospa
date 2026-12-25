@@ -346,7 +346,7 @@ elif [ "$FLAG_IMG_ZIP" = 'y' ]; then
     checkExit
 
 else
-    m otapackage "$CMD"
+    m otapackage target-files-package "$CMD"
 
     checkExit
 
