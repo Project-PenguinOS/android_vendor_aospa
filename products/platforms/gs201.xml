@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+    Copyright (C) 2026 The PenguinOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<manifest>
+  <project path="device/google/gs201" name="Project-PenguinOS/android_device_google_gs201" remote="penguin" revision="celerity" />
+  <project path="device/google/pantah" name="Project-PenguinOS/android_device_google_pantah" remote="penguin" revision="celerity" />
+  <project path="device/google/pantah-kernels/6.1" name="Project-PenguinOS/android_device_google_pantah-kernels" remote="penguin" revision="celerity" clone-depth="1" />
+  <!-- Pixel HALs -->
+  <project path="hardware/google/camera" name="LineageOS/android_hardware_google_camera" remote="github" revision="lineage-24.0" />
+  <project path="hardware/google/interfaces" name="LineageOS/android_hardware_google_interfaces" remote="github" revision="lineage-24.0" />
+  <project path="hardware/google/pixel" name="LineageOS/android_hardware_google_pixel" remote="github" revision="lineage-24.0" />
+  <project path="hardware/google/pixel-sepolicy" name="LineageOS/android_hardware_google_pixel-sepolicy" remote="github" revision="lineage-24.0" />
+  <project path="hardware/lineage/generic-ims" name="LineageOS/android_hardware_lineage_generic-ims" remote="github" revision="lineage-24.0" />
+  <!-- Without the Qualcomm changes -->
+  <project path="external/tinycompress" name="LineageOS/android_external_tinycompress" remote="github" revision="lineage-24.0" />
+  <project path="external/wpa_supplicant_8" name="LineageOS/android_external_wpa_supplicant_8" remote="github" revision="lineage-24.0" />
+  <!-- ViPER4Android -->
+  <project path="packages/apps/ViPER4AndroidFX" name="therealmharc-stuffs/packages_apps_ViPER4AndroidFX" remote="github" revision="740795f30e68a671b04a11d32a5da1a7e3dbc96c" upstream="cnb" />
+</manifest>

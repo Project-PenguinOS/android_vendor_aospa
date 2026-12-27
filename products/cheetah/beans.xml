@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+    Copyright (C) 2026 The PenguinOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<manifest>
+  <include name="../platforms/gs201.xml" />
+  <project path="vendor/google/cheetah" name="Project-PenguinOS/proprietary_vendor_google_cheetah" remote="penguin" revision="celerity" clone-depth="1" />
+</manifest>
