@@ -138,6 +138,12 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     PenguinWidgets
 
+# Penguin Browser
+ifneq ($(wildcard packages/apps/PenguinBrowserChromium/PenguinBrowserChromium.apk),)
+PRODUCT_PACKAGES += \
+    PenguinBrowserChromium
+endif
+
 # Dex2oat
 PRODUCT_SYSTEM_EXT_PROPERTIES += \
     dalvik.vm.dex2oat64.enabled=true
